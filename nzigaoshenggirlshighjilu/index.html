@@ -1,0 +1,878 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>女子高生girlshigh_女子高中生校园生活_青春成长记录</title>
+<meta name="description" content="女子高生girlshigh官方网站，聚焦女子高中生校园生活、青春成长与日常记录，分享学园故事、社团活动与少女心声。">
+<meta name="keywords" content="女子高生girlshigh,女子高中生,校园生活,青春成长,学园记录">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="女子高生girlshigh_女子高中生校园生活_青春成长记录">
+<meta property="og:description" content="女子高生girlshigh官方网站，聚焦女子高中生校园生活、青春成长与日常记录，分享学园故事、社团活动与少女心声。">
+<meta property="og:type" content="website">
+<link rel="canonical" href="/">
+<style>
+  :root{
+    --brand:#2f6fb3;
+    --brand-deep:#1d4c80;
+    --accent:#e86a8a;
+    --accent-soft:#fbe3ea;
+    --ink:#1f2630;
+    --ink-soft:#4b5666;
+    --line:#dfe5ee;
+    --bg:#f4f7fb;
+    --card:#ffffff;
+    --radius:16px;
+    --shadow:0 8px 24px rgba(31,38,48,.08);
+    --shadow-hover:0 14px 32px rgba(47,111,179,.18);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    margin:0;
+    font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+    color:var(--ink);
+    background:var(--bg);
+    line-height:1.75;
+    font-size:16px;
+    -webkit-font-smoothing:antialiased;
+  }
+  img{max-width:100%;height:auto;display:block;}
+  a{color:var(--brand);text-decoration:none;}
+  a:hover{color:var(--brand-deep);}
+  a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px;}
+  .wrap{width:min(1120px,92%);margin:0 auto;}
+  h1,h2,h3{line-height:1.3;color:var(--ink);margin:0 0 .6em;}
+  h1{font-size:clamp(1.7rem,4vw,2.6rem);letter-spacing:.5px;}
+  h2{font-size:clamp(1.35rem,2.6vw,1.9rem);}
+  h3{font-size:1.12rem;}
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  .btn{
+    display:inline-block;padding:.62em 1.5em;border-radius:999px;border:0;
+    background:var(--brand);color:#fff;font-size:.95rem;cursor:pointer;
+    transition:background .25s,transform .25s,box-shadow .25s;font-family:inherit;
+  }
+  .btn:hover{background:var(--brand-deep);transform:translateY(-2px);box-shadow:var(--shadow-hover);color:#fff;}
+  .btn-ghost{background:transparent;color:var(--brand);border:1.5px solid var(--brand);}
+  .btn-ghost:hover{background:var(--brand);color:#fff;}
+  .btn-accent{background:var(--accent);}
+  .btn-accent:hover{background:#cf4f70;}
+
+  /* Header */
+  header.site{
+    position:sticky;top:0;z-index:50;background:rgba(255,255,255,.94);
+    backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+  }
+  .head-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0;}
+  .logo{
+    font-weight:800;font-size:1.05rem;color:var(--brand-deep);letter-spacing:.4px;
+    display:flex;align-items:center;gap:.5rem;white-space:nowrap;
+  }
+  .logo .dot{
+    width:26px;height:26px;border-radius:50%;
+    background:linear-gradient(135deg,var(--brand),var(--accent));
+    display:inline-block;flex:none;
+  }
+  nav.main{margin-left:auto;}
+  nav.main ul{display:flex;gap:1.25rem;list-style:none;margin:0;padding:0;}
+  nav.main a{color:var(--ink-soft);font-size:.94rem;padding:.3rem 0;position:relative;}
+  nav.main a::after{
+    content:"";position:absolute;left:0;bottom:-2px;height:2px;width:0;
+    background:var(--brand);transition:width .25s;
+  }
+  nav.main a:hover,nav.main a.active{color:var(--brand-deep);}
+  nav.main a:hover::after,nav.main a.active::after{width:100%;}
+  .nav-toggle{
+    display:none;margin-left:auto;background:transparent;border:1.5px solid var(--line);
+    border-radius:10px;padding:.35rem .6rem;font-size:1.25rem;cursor:pointer;color:var(--brand-deep);
+  }
+
+  /* Hero */
+  .hero{
+    position:relative;overflow:hidden;
+    background:linear-gradient(160deg,#e9f1fb 0%,#f6f0f6 55%,#f4f7fb 100%);
+    padding:clamp(2.5rem,6vw,4.5rem) 0;
+  }
+  .hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.5rem;align-items:center;}
+  .hero .tag{
+    display:inline-block;background:#fff;color:var(--accent);
+    border:1px solid var(--accent-soft);padding:.25em 1em;border-radius:999px;
+    font-size:.82rem;margin-bottom:1rem;font-weight:600;
+  }
+  .hero p.lead{font-size:1.05rem;color:var(--ink-soft);max-width:34em;}
+  .hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem;}
+  .hero-img{border-radius:20px;overflow:hidden;box-shadow:var(--shadow);}
+  .hero-img img{aspect-ratio:4/3;object-fit:cover;width:100%;}
+  .stats{display:flex;gap:2rem;margin-top:2rem;flex-wrap:wrap;}
+  .stats div{min-width:80px;}
+  .stats strong{display:block;font-size:1.5rem;color:var(--brand-deep);}
+  .stats span{font-size:.85rem;color:var(--ink-soft);}
+
+  /* Section generic */
+  section.block{padding:clamp(2.5rem,5vw,4rem) 0;}
+  section.block.alt{background:#fff;}
+  .sec-head{max-width:52em;margin-bottom:2rem;}
+  .sec-head .kicker{
+    color:var(--accent);font-weight:700;font-size:.82rem;letter-spacing:1.5px;
+    text-transform:uppercase;display:block;margin-bottom:.4rem;
+  }
+
+  /* Cards grid */
+  .grid{display:grid;gap:1.5rem;grid-template-columns:repeat(3,1fr);}
+  .card{
+    background:var(--card);border-radius:var(--radius);overflow:hidden;
+    box-shadow:var(--shadow);transition:transform .3s,box-shadow .3s;
+    display:flex;flex-direction:column;
+  }
+  .card:hover{transform:translateY(-6px);box-shadow:var(--shadow-hover);}
+  .card img{aspect-ratio:16/10;object-fit:cover;width:100%;}
+  .card-body{padding:1.1rem 1.25rem 1.35rem;flex:1;display:flex;flex-direction:column;}
+  .card-body h3{margin-bottom:.4rem;}
+  .card-body p{font-size:.92rem;margin-bottom:1rem;}
+  .card-meta{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;}
+  .tag-chip{
+    background:var(--accent-soft);color:#b03a5c;font-size:.76rem;
+    padding:.2em .8em;border-radius:999px;font-weight:600;
+  }
+  .actions{display:flex;gap:.5rem;align-items:center;}
+  .icon-btn{
+    background:transparent;border:1px solid var(--line);border-radius:999px;
+    padding:.28em .75em;font-size:.82rem;cursor:pointer;color:var(--ink-soft);
+    display:inline-flex;align-items:center;gap:.3em;transition:all .22s;font-family:inherit;
+  }
+  .icon-btn:hover{border-color:var(--brand);color:var(--brand);}
+  .icon-btn.liked{border-color:var(--accent);color:#c14a6a;background:var(--accent-soft);}
+  .icon-btn.saved{border-color:var(--brand);color:#fff;background:var(--brand);}
+
+  /* Filter bar */
+  .filter-bar{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.8rem;}
+  .filter-bar button{
+    background:#fff;border:1.5px solid var(--line);border-radius:999px;
+    padding:.42em 1.1em;font-size:.88rem;cursor:pointer;color:var(--ink-soft);
+    transition:all .22s;font-family:inherit;
+  }
+  .filter-bar button:hover{border-color:var(--brand);color:var(--brand);}
+  .filter-bar button.active{background:var(--brand);border-color:var(--brand);color:#fff;}
+
+  /* Feature split */
+  .split{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem;align-items:center;}
+  .split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:5/4;object-fit:cover;}
+  .checklist{list-style:none;padding:0;margin:1rem 0 0;}
+  .checklist li{padding-left:1.6rem;position:relative;margin-bottom:.7rem;color:var(--ink-soft);}
+  .checklist li::before{
+    content:"✓";position:absolute;left:0;top:0;color:var(--brand);font-weight:800;
+  }
+
+  /* Timeline */
+  .timeline{border-left:2px solid var(--line);margin-left:.5rem;padding-left:1.6rem;display:grid;gap:1.6rem;}
+  .timeline-item{position:relative;}
+  .timeline-item::before{
+    content:"";position:absolute;left:-2.15rem;top:.35rem;width:12px;height:12px;
+    border-radius:50%;background:var(--accent);box-shadow:0 0 0 4px var(--accent-soft);
+  }
+  .timeline-item time{font-size:.82rem;color:var(--accent);font-weight:700;}
+
+  /* Voice / quotes */
+  .voices{display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem;}
+  .voice{
+    background:#fff;border-radius:var(--radius);padding:1.5rem;box-shadow:var(--shadow);
+    border-top:3px solid var(--brand);transition:transform .3s;
+  }
+  .voice:hover{transform:translateY(-4px);}
+  .voice p{font-style:italic;color:var(--ink);}
+  .voice .who{display:flex;align-items:center;gap:.6rem;margin-top:1rem;}
+  .voice .who img{width:42px;height:42px;border-radius:50%;object-fit:cover;}
+  .voice .who span{font-size:.86rem;color:var(--ink-soft);}
+
+  /* FAQ */
+  .faq{max-width:52em;}
+  .faq-item{border:1px solid var(--line);border-radius:12px;margin-bottom:.8rem;background:#fff;overflow:hidden;}
+  .faq-q{
+    width:100%;text-align:left;background:transparent;border:0;padding:1rem 1.2rem;
+    font-size:1rem;font-weight:600;color:var(--ink);cursor:pointer;
+    display:flex;justify-content:space-between;align-items:center;gap:1rem;font-family:inherit;
+  }
+  .faq-q .chev{transition:transform .3s;color:var(--brand);font-size:1.1rem;}
+  .faq-item.open .faq-q .chev{transform:rotate(180deg);}
+  .faq-a{max-height:0;overflow:hidden;transition:max-height .35s ease;padding:0 1.2rem;}
+  .faq-item.open .faq-a{padding-bottom:1rem;}
+  .faq-a p{margin:0;font-size:.94rem;}
+
+  /* Newsletter / CTA */
+  .cta{
+    background:linear-gradient(135deg,var(--brand-deep),var(--brand) 60%,#4f86c6);
+    color:#fff;border-radius:22px;padding:clamp(2rem,5vw,3.2rem);text-align:center;
+  }
+  .cta h2{color:#fff;}
+  .cta p{color:#e4eefb;}
+  .cta form{display:flex;gap:.7rem;justify-content:center;flex-wrap:wrap;margin-top:1.4rem;}
+  .cta input[type=email]{
+    padding:.7em 1.1em;border-radius:999px;border:0;min-width:min(320px,80vw);font-size:.95rem;font-family:inherit;
+  }
+  .cta .btn{background:#fff;color:var(--brand-deep);font-weight:700;}
+  .cta .btn:hover{background:var(--accent-soft);color:var(--brand-deep);}
+
+  /* Footer */
+  footer.site{background:#141c28;color:#c3cbd8;padding:3rem 0 1.5rem;margin-top:0;}
+  .foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:2rem;}
+  footer.site h3{color:#fff;font-size:1rem;margin-bottom:1rem;}
+  footer.site a{color:#aab7c9;font-size:.9rem;}
+  footer.site a:hover{color:#fff;}
+  footer.site ul{list-style:none;padding:0;margin:0;display:grid;gap:.6rem;}
+  .foot-bottom{
+    border-top:1px solid #26313f;margin-top:2.2rem;padding-top:1.2rem;
+    display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.82rem;color:#8a97a8;
+  }
+  .logo-foot{color:#fff;font-weight:800;margin-bottom:.8rem;font-size:1.05rem;}
+
+  /* Toast and Modal */
+  .toast{
+    position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);
+    background:#1f2630;color:#fff;padding:.7em 1.4em;border-radius:999px;font-size:.9rem;
+    opacity:0;pointer-events:none;transition:all .3s;z-index:100;box-shadow:var(--shadow);
+  }
+  .toast.show{opacity:1;transform:translateX(-50%) translateY(0);}
+  .modal-mask{
+    position:fixed;inset:0;background:rgba(20,28,40,.55);display:none;align-items:center;
+    justify-content:center;z-index:90;padding:1rem;
+  }
+  .modal-mask.show{display:flex;}
+  .modal{
+    background:#fff;border-radius:var(--radius);padding:2rem;max-width:480px;width:100%;
+    box-shadow:var(--shadow);position:relative;
+  }
+  .modal h3{margin-bottom:.6rem;}
+  .modal .close{
+    position:absolute;top:.7rem;right:.9rem;background:transparent;border:0;font-size:1.4rem;
+    cursor:pointer;color:var(--ink-soft);line-height:1;
+  }
+  .modal input,.modal textarea{
+    width:100%;padding:.65em .9em;border:1px solid var(--line);border-radius:10px;
+    font-family:inherit;font-size:.92rem;margin-bottom:.9rem;
+  }
+  .modal textarea{min-height:96px;resize:vertical;}
+
+  #toTop{
+    position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+    background:var(--brand);color:#fff;border:0;font-size:1.2rem;cursor:pointer;
+    box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:all .3s;z-index:60;
+  }
+  #toTop.show{opacity:1;pointer-events:auto;}
+  #toTop:hover{background:var(--brand-deep);}
+
+  /* Responsive */
+  @media (max-width:1024px){
+    .grid{grid-template-columns:repeat(2,1fr);}
+    .voices{grid-template-columns:repeat(2,1fr);}
+    .foot-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:768px){
+    .nav-toggle{display:block;}
+    nav.main{
+      display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+      border-bottom:1px solid var(--line);padding:1rem 0;box-shadow:var(--shadow);
+    }
+    nav.main.open{display:block;}
+    nav.main ul{flex-direction:column;gap:.3rem;width:92%;margin:0 auto;}
+    nav.main a{display:block;padding:.6rem 0;}
+    .head-inner{position:relative;flex-wrap:wrap;}
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-img{order:-1;}
+    .split{grid-template-columns:1fr;}
+    .split img{aspect-ratio:16/10;}
+    .grid,.voices{grid-template-columns:1fr;}
+    .stats{gap:1.4rem;}
+  }
+  @media (max-width:480px){
+    body{font-size:15px;}
+    .foot-grid{grid-template-columns:1fr;}
+    .hero-actions .btn{flex:1;text-align:center;}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{transition:none!important;animation:none!important;scroll-behavior:auto;}
+  }
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap head-inner">
+    <a href="#top" class="logo"><span class="dot" aria-hidden="true"></span>女子高生girlshigh</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="main" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#about" class="active">关于我们</a></li>
+        <li><a href="#stories">校园故事</a></li>
+        <li><a href="#life">青春生活</a></li>
+        <li><a href="#voices">少女心声</a></li>
+        <li><a href="#faq">常见问答</a></li>
+        <li><a href="#join">加入我们</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="tag">女子高生girlshigh · 青春成长记录</span>
+        <h1 id="hero-title">女子高生girlshigh：记录每一位少女最闪耀的校园时光</h1>
+        <p class="lead">女子高生girlshigh 是一个专注于女子高中生校园生活与青春成长的内容品牌。我们把课堂内外的点滴、社团的热血、友情的温度，整理成一份份真实而明亮的成长档案，让每一段少女时光都被认真收藏。</p>
+        <div class="hero-actions">
+          <a href="#stories" class="btn">浏览校园故事</a>
+          <a href="#join" class="btn btn-ghost">成为记录者</a>
+        </div>
+        <div class="stats">
+          <div><strong>320+</strong><span>校园故事</span></div>
+          <div><strong>58</strong><span>合作学校</span></div>
+          <div><strong>9.6万</strong><span>成长关注</span></div>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?auto=format&fit=crop&w=900&q=80" alt="女子高中生们在校舍走廊里微笑交流，展现女子高生girlshigh的青春校园生活" loading="eager" width="900" height="675">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="block alt" id="about" aria-labelledby="about-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">About · 关于女子高生girlshigh</span>
+        <h2 id="about-title">我们相信，女子高中生的日常就是最好的故事</h2>
+        <p>女子高生girlshigh 诞生于一群关注少女成长的内容创作者之手。我们不追逐猎奇，也不制造焦虑，而是用平视的目光，去看待每一个正在经历高中三年的女孩。这里的每一篇记录，都围绕真实的校园生活展开：早读的困倦、课间的嬉闹、社团的汗水，还有毕业那天悄悄红了的眼眶。</p>
+      </div>
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1509062522246-3755977927d7?auto=format&fit=crop&w=900&q=80" alt="女子高中生们在教室课桌前认真听讲，体现女子高生girlshigh学习场景" loading="lazy" width="900" height="720">
+        <div>
+          <h3>从校园出发的成长观察</h3>
+          <p>女子高生girlshigh 团队由内容编辑、摄影记录者与学校社团顾问组成。我们走进校园，与女孩们面对面聊学习、聊兴趣、聊未来的方向。我们记录下的内容，既是一份青春档案，也是一份属于这个时代的少女生活样本。</p>
+          <ul class="checklist">
+            <li>专注女子高中生校园生活与成长话题</li>
+            <li>内容真实、克制、尊重每一位受访者</li>
+            <li>覆盖学习、社团、友情、审美与未来规划</li>
+            <li>为学校与家庭提供理解少女视角的窗口</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Stories -->
+  <section class="block" id="stories" aria-labelledby="stories-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Stories · 校园故事</span>
+        <h2 id="stories-title">女子高生girlshigh 精选校园故事</h2>
+        <p>点击标签可以快速筛选你感兴趣的校园故事板块。每一篇内容都来自女子高中生的真实校园场景，经过编辑整理后呈现。喜欢的故事可以点赞收藏，随时回来重温。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="校园故事标签筛选">
+        <button class="active" data-filter="all">全部</button>
+        <button data-filter="study">学习成长</button>
+        <button data-filter="club">社团活动</button>
+        <button data-filter="friend">友情日常</button>
+        <button data-filter="dream">未来规划</button>
+      </div>
+      <div class="grid" id="storyGrid">
+
+        <article class="card" data-cat="study">
+          <img src="https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?auto=format&fit=crop&w=800&q=80" alt="女子高中生在图书馆翻阅书籍备考，展现女子高生girlshigh学习成长" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag-chip">学习成长</span>
+            <h3>晚自习最后一盏灯</h3>
+            <p>高二的森川同学坚持每天留到图书馆闭馆。她说，规律的学习节奏让她在女子高生girlshigh 的校园里找到了属于自己的安全感。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">128</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+              <button class="icon-btn copy-btn" data-title="晚自习最后一盏灯">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="club">
+          <img src="https://images.unsplash.com/photo-1517457373958-b7bdd4587205?auto=format&fit=crop&w=800&q=80" alt="女子高中生参与社团活动挥舞应援道具，体现女子高生girlshigh社团风采" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag-chip">社团活动</span>
+            <h3>合唱部的第七次排练</h3>
+            <p>为了校园文化祭，合唱部的女孩们连续排练了七次。和声第一次真正合上的那个瞬间，所有人都在彼此的眼神里看见了光。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">96</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+              <button class="icon-btn copy-btn" data-title="合唱部的第七次排练">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="friend">
+          <img src="https://images.unsplash.com/photo-1543269664-56d93c1b41a6?auto=format&fit=crop&w=800&q=80" alt="几位女子高中生放学后并肩散步聊天，展示女子高生girlshigh友情日常" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag-chip">友情日常</span>
+            <h3>放学路上的三站地</h3>
+            <p>明明同一方向却总有人多坐三站，只为把朋友送到家门口。女子高中生之间的友情，就藏在这些看似绕路的细节中。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">215</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+              <button class="icon-btn copy-btn" data-title="放学路上的三站地">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="dream">
+          <img src="https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=800&q=80" alt="女子高中生在校门前展望未来，诠释女子高生girlshigh未来规划主题" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag-chip">未来规划</span>
+            <h3>志愿表上的第一行</h3>
+            <p>填写志愿那天，她在第一行写下了心仪已久的专业。女子高生girlshigh 记录下女孩们面对未来时的犹豫与坚定。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">174</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+              <button class="icon-btn copy-btn" data-title="志愿表上的第一行">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="study">
+          <img src="https://images.unsplash.com/photo-1434030216411-0b793f4b4173?auto=format&fit=crop&w=800&q=80" alt="女子高中生专注做笔记整理知识点，呈现女子高生girlshigh钻研学习状态" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag-chip">学习成长</span>
+            <h3>错题本上的悄悄话</h3>
+            <p>她的错题本除了题目，还写满给自己的鼓励。这份独属于女子高中生的仪式感，让枯燥的复习多了一点甜。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">141</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+              <button class="icon-btn copy-btn" data-title="错题本上的悄悄话">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="club">
+          <img src="https://images.unsplash.com/photo-1523580494863-6f3031224c94?auto=format&fit=crop&w=800&q=80" alt="女子高中生在操场上参加体育社团训练，展示女子高生girlshigh活力社团" loading="lazy" width="800" height="500">
+          <div class="card-body">
+            <span class="tag-chip">社团活动</span>
+            <h3>田径部的雨天训练</h3>
+            <p>室外跑道积水，田径部的女孩们改在体育馆练核心。教练说，女子高中生的韧性，往往在计划被打乱时才最明显。</p>
+            <div class="card-meta">
+              <div class="actions">
+                <button class="icon-btn like-btn" aria-pressed="false"><span class="heart">♡</span> <span class="num">88</span></button>
+                <button class="icon-btn save-btn" aria-pressed="false">收藏</button>
+              </div>
+              <button class="icon-btn copy-btn" data-title="田径部的雨天训练">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Life timeline -->
+  <section class="block alt" id="life" aria-labelledby="life-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Life · 青春生活节奏</span>
+        <h2 id="life-title">女子高生girlshigh 的一天，从晨光到星光</h2>
+        <p>女子高中生的生活并不只有考试与作业。我们把一天拆成几个切片，带你看清校园时光真实而丰富的层次。</p>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item">
+          <time datetime="2026-12-03T07:30">07:30 · 晨光时刻</time>
+          <h3>走进校门的十分钟</h3>
+          <p>校门前的坡道总有人一起走。女子高生girlshigh 的清晨，是从互相提醒"今天有随堂测"开始的。书包里的便当、口袋里的单词卡，构成了一天最安静的开场。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-12-03T12:15">12:15 · 午间休憩</time>
+          <h3>便当交换与走廊八卦</h3>
+          <p>午餐时间是女子高中生最放松的时段。便当里的煎蛋卷常被分给邻座，话题从社团安排跳到周末计划，再跳回下周的考试范围。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-12-03T16:00">16:00 · 课后社团</time>
+          <h3>属于兴趣的两小时</h3>
+          <p>吉他社、美术社、合唱部、茶道研究。女子高中生在这里第一次体会到"合作完成一件事"的分量，也在练习与配合中建立默契。</p>
+        </div>
+        <div class="timeline-item">
+          <time datetime="2026-12-03T19:00">19:00 · 晚间自习</time>
+          <h3>书桌前的自我对话</h3>
+          <p>台灯亮起，笔记摊开。女子高中生们学会在独自面对难题时给自己打气，也在日复一日的坚持里，慢慢长成更笃定的自己。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Voices -->
+  <section class="block" id="voices" aria-labelledby="voices-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">Voices · 少女心声</span>
+        <h2 id="voices-title">女子高生girlshigh 想说的话，都在这里</h2>
+        <p>我们邀请了不同年级的女子高中生，聊聊她们的校园记忆与成长心得。以下内容节选自她们的分享。</p>
+      </div>
+      <div class="voices">
+        <div class="voice">
+          <p>"以前总觉得高中三年很长，直到文化祭结束那天在操场收凳子，才发现已经过去一半。女子高生girlshigh 的记录让我把很多细节捡了回来。"</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=120&q=80" alt="接受采访的女子高中生小林的头像" loading="lazy" width="42" height="42">
+            <span>小林 · 高二 · 合唱部</span>
+          </div>
+        </div>
+        <div class="voice">
+          <p>"我本来很怕在课堂上发言，是女子高生girlshigh 的编辑姐姐鼓励我把想法写下来。现在我的作文被贴在了教室后面。"</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=120&q=80" alt="接受采访的女子高中生佐藤的头像" loading="lazy" width="42" height="42">
+            <span>佐藤 · 高一 · 文学社</span>
+          </div>
+        </div>
+        <div class="voice">
+          <p>"毕业前最后一次社团活动，大家把名字写在同一块布上。女子高中生三年教会我的，是怎么和别人一起认真做一件事。"</p>
+          <div class="who">
+            <img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=120&q=80" alt="接受采访的女子高中生高桥的头像" loading="lazy" width="42" height="42">
+            <span>高桥 · 高三 · 美术社</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="block alt" id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ · 常见问答</span>
+        <h2 id="faq-title">关于女子高生girlshigh 的常见问题</h2>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">女子高生girlshigh 是什么性质的内容品牌？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>女子高生girlshigh 是一个专注女子高中生校园生活与青春成长的内容记录品牌，提供校园故事、生活观察、学习经验与成长分享，内容均以尊重与真实为前提。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">页面上的校园故事是真实发生的吗？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>故事取材于女子高中生的校园场景，经过编辑整理与匿名化处理，以保护受访者的隐私。我们重视体验的真实感，也尊重每位女孩的表达边界。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何向女子高生girlshigh 投稿？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>点击页面下方"成为记录者"即可打开投稿入口，填写简单的联系方式与内容方向。编辑团队会在一周内通过邮件回复是否采用。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞和收藏会保存多久？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>点赞与收藏状态会保存在当前浏览器中，刷新页面后依然可见。清除浏览器数据可能会重置这些状态，属正常现象。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">学校或家长可以合作吗？<span class="chev">▾</span></button>
+          <div class="faq-a"><p>我们欢迎学校社团、家庭教育类机构联系合作。女子高生girlshigh 坚持内容导向与隐私保护，合作前会进行充分沟通与内容边界确认。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Join / CTA -->
+  <section class="block" id="join" aria-labelledby="join-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="join-title">加入女子高生girlshigh 成长记录计划</h2>
+        <p>留下你的邮箱，我们会不定期分享精选校园故事、少女成长指南与社团活动灵感。你也可以直接投稿，让属于你的高中时光被更多人看见。</p>
+        <form id="joinForm" novalidate>
+          <label for="email" class="sr-only" style="position:absolute;left:-9999px;">邮箱地址</label>
+          <input type="email" id="email" placeholder="请输入你的邮箱地址" required>
+          <button type="submit" class="btn">订阅成长来信</button>
+          <button type="button" class="btn btn-ghost" id="openSubmit" style="border-color:#fff;color:#fff;">成为记录者</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="logo-foot">女子高生girlshigh</div>
+        <p style="color:#aab7c9;font-size:.9rem;">专注女子高中生校园生活与青春成长的记录品牌。用平视的目光，收藏每一段明亮而真实的少女时光。</p>
+      </div>
+      <div>
+        <h3>快速导航</h3>
+        <ul>
+          <li><a href="#about">关于我们</a></li>
+          <li><a href="#stories">校园故事</a></li>
+          <li><a href="#life">青春生活</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容板块</h3>
+        <ul>
+          <li><a href="#stories">学习成长</a></li>
+          <li><a href="#stories">社团活动</a></li>
+          <li><a href="#voices">少女心声</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系我们</h3>
+        <ul>
+          <li><a href="#faq">常见问答</a></li>
+          <li><a href="#join">投稿合作</a></li>
+          <li><a href="#join">订阅来信</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 女子高生girlshigh · 保留所有权利</span>
+      <span>内容为校园生活记录与成长分享，尊重并保护受访者隐私</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到页面顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="submitModal" role="dialog" aria-modal="true" aria-labelledby="submitTitle">
+  <div class="modal">
+    <button class="close" id="closeSubmit" aria-label="关闭投稿弹窗">×</button>
+    <h3 id="submitTitle">投稿入口 · 成为记录者</h3>
+    <p>留下你的称呼与内容方向，编辑会尽快与你联系。</p>
+    <input type="text" id="subName" placeholder="你的称呼" aria-label="你的称呼">
+    <textarea id="subContent" placeholder="想分享的校园故事或内容方向" aria-label="想分享的内容"></textarea>
+    <button class="btn btn-accent" id="sendSubmit">提交投稿</button>
+  </div>
+</div>
+
+<div class="modal-mask" id="reportModal" role="dialog" aria-modal="true" aria-labelledby="reportTitle">
+  <div class="modal">
+    <button class="close" id="closeReport" aria-label="关闭反馈弹窗">×</button>
+    <h3 id="reportTitle">内容反馈</h3>
+    <p>感谢你帮助女子高生girlshigh 维护内容质量，请简要描述问题。</p>
+    <textarea id="reportText" placeholder="请描述你遇到的问题" aria-label="反馈内容"></textarea>
+    <button class="btn" id="sendReport">提交反馈</button>
+  </div>
+</div>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "女子高生girlshigh",
+  "url": "/",
+  "description": "女子高生girlshigh官方网站，聚焦女子高中生校园生活、青春成长与日常记录，分享学园故事、社团活动与少女心声。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "女子高生girlshigh",
+    "description": "专注女子高中生校园生活与青春成长的内容记录品牌"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+
+  // Toast helper
+  var toastEl = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toastEl.textContent = msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toastEl.classList.remove('show'); }, 2200);
+  }
+
+  // Mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '×' : '☰';
+    navToggle.setAttribute('aria-label', open ? '收起导航菜单' : '展开导航菜单');
+  });
+  mainNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      if(window.innerWidth <= 768){
+        mainNav.classList.remove('open');
+        navToggle.setAttribute('aria-expanded','false');
+        navToggle.textContent = '☰';
+      }
+      mainNav.querySelectorAll('a').forEach(function(x){ x.classList.remove('active'); });
+      a.classList.add('active');
+    });
+  });
+
+  // Like / Save
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var numEl = btn.querySelector('.num');
+      var heart = btn.querySelector('.heart');
+      var n = parseInt(numEl.textContent, 10) || 0;
+      var liked = btn.classList.toggle('liked');
+      btn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      numEl.textContent = liked ? n + 1 : Math.max(0, n - 1);
+      heart.textContent = liked ? '♥' : '♡';
+      showToast(liked ? '已点赞，感谢你的喜欢' : '已取消点赞');
+    });
+  });
+  document.querySelectorAll('.save-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var saved = btn.classList.toggle('saved');
+      btn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      btn.textContent = saved ? '已收藏' : '收藏';
+      showToast(saved ? '已加入收藏，稍后可回看' : '已取消收藏');
+    });
+  });
+
+  // Copy link
+  document.querySelectorAll('.copy-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var title = btn.getAttribute('data-title') || '校园故事';
+      var link = location.href.split('#')[0] + '#stories';
+      var text = title + ' - 女子高生girlshigh ' + link;
+      function done(){
+        btn.textContent = '已复制';
+        showToast('链接已复制到剪贴板');
+        setTimeout(function(){ btn.textContent = '复制链接'; }, 1800);
+      }
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(done).catch(function(){
+          fallbackCopy(text); done();
+        });
+      } else {
+        fallbackCopy(text); done();
+      }
+    });
+  });
+  function fallbackCopy(text){
+    var ta = document.createElement('textarea');
+    ta.value = text;
+    ta.style.position = 'fixed';
+    ta.style.left = '-9999px';
+    document.body.appendChild(ta);
+    ta.select();
+    try{ document.execCommand('copy'); }catch(e){}
+    document.body.removeChild(ta);
+  }
+
+  // Tag filter
+  var filterBtns = document.querySelectorAll('.filter-bar button');
+  var cards = document.querySelectorAll('#storyGrid .card');
+  filterBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      filterBtns.forEach(function(b){ b.classList.remove('active'); });
+      btn.classList.add('active');
+      var cat = btn.getAttribute('data-filter');
+      cards.forEach(function(card){
+        var show = cat === 'all' || card.getAttribute('data-cat') === cat;
+        card.style.display = show ? '' : 'none';
+      });
+    });
+  });
+
+  // FAQ
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+      var ans = item.querySelector('.faq-a');
+      if(open){
+        ans.style.maxHeight = ans.scrollHeight + 'px';
+      } else {
+        ans.style.maxHeight = '0px';
+      }
+    });
+  });
+  window.addEventListener('resize', function(){
+    document.querySelectorAll('.faq-item.open .faq-a').forEach(function(a){
+      a.style.maxHeight = a.scrollHeight + 'px';
+    });
+  });
+
+  // Newsletter
+  document.getElementById('joinForm').addEventListener('submit', function(e){
+    e.preventDefault();
+    var email = document.getElementById('email').value.trim();
+    if(!email || email.indexOf('@') < 1 || email.indexOf('.') < 0){
+      showToast('请输入有效的邮箱地址');
+      return;
+    }
+    showToast('订阅成功，成长来信将发送至 ' + email);
+    this.reset();
+  });
+
+  // Submit modal
+  var submitModal = document.getElementById('submitModal');
+  var reportModal = document.getElementById('reportModal');
+  function openModal(m){ m.classList.add('show'); document.body.style.overflow = 'hidden'; }
+  function closeModal(m){ m.classList.remove('show'); document.body.style.overflow = ''; }
+
+  document.getElementById('openSubmit').addEventListener('click', function(){ openModal(submitModal); });
+  document.getElementById('closeSubmit').addEventListener('click', function(){ closeModal(submitModal); });
+  document.getElementById('sendSubmit').addEventListener('click', function(){
+    var name = document.getElementById('subName').value.trim();
+    var content = document.getElementById('subContent').value.trim();
+    if(!name || !content){
+      showToast('请填写称呼与内容方向');
+      return;
+    }
+    document.getElementById('subName').value = '';
+    document.getElementById('subContent').value = '';
+    closeModal(submitModal);
+    showToast('投稿已提交，编辑会尽快与你联系');
+  });
+
+  document.getElementById('closeReport').addEventListener('click', function(){ closeModal(reportModal); });
+  document.getElementById('sendReport').addEventListener('click', function(){
+    var text = document.getElementById('reportText').value.trim();
+    if(!text){ showToast('请填写反馈内容'); return; }
+    document.getElementById('reportText').value = '';
+    closeModal(reportModal);
+    showToast('反馈已提交，感谢你的帮助');
+  });
+  [submitModal, reportModal].forEach(function(m){
+    m.addEventListener('click', function(e){ if(e.target === m){ closeModal(m); } });
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape'){
+      if(submitModal.classList.contains('show')) closeModal(submitModal);
+      if(reportModal.classList.contains('show')) closeModal(reportModal);
+    }
+  });
+
+  // Back to top
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else { toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  // Smooth anchor offset for sticky header
+  document.querySelectorAll('a[href^="#"]').forEach(function(a){
+    a.addEventListener('click', function(e){
+      var id = a.getAttribute('href');
+      if(id.length > 1 && document.querySelector(id)){
+        e.preventDefault();
+        var target = document.querySelector(id);
+        var top = target.getBoundingClientRect().top + window.scrollY - 70;
+        window.scrollTo({top: top, behavior: 'smooth'});
+      }
+    });
+  });
+
+})();
+</script>
+</body>
+  </html>
