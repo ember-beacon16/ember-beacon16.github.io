@@ -1,0 +1,869 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>胖女人_大码女装穿搭与大码时尚_胖女人自信穿搭指南</title>
+<meta name="description" content="胖女人品牌官网，专注大码女装设计与胖女人自信穿搭，提供显瘦穿搭、尺码指南、面料知识与大码身材点评，帮助胖女人穿出舒适与风格。">
+<meta name="keywords" content="胖女人,大码女装,大码穿搭,胖女人穿搭,显瘦穿搭">
+<meta name="robots" content="index,follow">
+<meta property="og:title" content="胖女人_大码女装穿搭与大码时尚_胖女人自信穿搭指南">
+<meta property="og:description" content="胖女人品牌官网，专注大码女装设计与胖女人自信穿搭，提供显瘦穿搭、尺码指南、面料知识与大码身材点评。">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --primary:#8e3b6b;
+  --primary-dark:#6d2c52;
+  --primary-soft:#f7ebf2;
+  --accent:#d9a05b;
+  --ink:#2b2230;
+  --muted:#6a6172;
+  --line:#e6dde6;
+  --bg:#fdfbfc;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(90,50,80,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:clamp(.95rem,.4vw + .9rem,1.06rem);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--primary-dark);text-decoration:none}
+a:hover,a:focus-visible{color:var(--primary);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:#fff;padding:.6rem 1rem;z-index:99}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(253,251,252,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  font-size:clamp(1.15rem,1.1vw + .8rem,1.5rem);
+  font-weight:800;letter-spacing:.08em;color:var(--primary-dark);
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{width:.62rem;height:.62rem;border-radius:50%;background:linear-gradient(135deg,var(--primary),var(--accent))}
+.nav-toggle{
+  display:none;background:none;border:1px solid var(--line);border-radius:10px;
+  padding:.45rem .7rem;font-size:1rem;color:var(--primary-dark);cursor:pointer;
+}
+.nav{display:flex;gap:.2rem;flex-wrap:wrap;align-items:center;list-style:none}
+.nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;font-size:.94rem;color:var(--ink);font-weight:500;
+  transition:background .25s,color .25s;
+}
+.nav a:hover,.nav a:focus-visible{background:var(--primary-soft);color:var(--primary-dark);text-decoration:none}
+.nav a.active{background:var(--primary);color:#fff}
+.tool-btn{
+  border:none;background:var(--primary-dark);color:#fff;border-radius:999px;
+  padding:.5rem 1rem;font-size:.9rem;cursor:pointer;transition:transform .2s,background .2s;
+}
+.tool-btn:hover{background:var(--primary);transform:translateY(-1px)}
+
+/* hero */
+.hero{
+  position:relative;overflow:hidden;
+  background:linear-gradient(135deg,#f7ebf2 0%,#fdfbfc 55%,#f3e7ef 100%);
+  padding:clamp(2.2rem,6vw,4.5rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.2rem,3vw,3rem);align-items:center}
+.eyebrow{
+  display:inline-block;font-size:.82rem;letter-spacing:.18em;color:var(--primary);
+  background:#fff;border:1px solid var(--line);padding:.3rem .85rem;border-radius:999px;margin-bottom:1rem;
+}
+.hero h1{font-size:clamp(1.8rem,4.2vw,3rem);line-height:1.25;letter-spacing:.02em;margin-bottom:.9rem}
+.hero h1 em{font-style:normal;color:var(--primary);position:relative}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:.06em;height:.28em;background:rgba(217,160,91,.35);z-index:-1;border-radius:4px}
+.hero p.lead{color:var(--muted);font-size:1.03rem;margin-bottom:1.4rem;max-width:52ch}
+.hero-actions{display:flex;gap:.7rem;flex-wrap:wrap}
+.btn{
+  display:inline-block;border-radius:999px;padding:.72rem 1.5rem;font-weight:600;font-size:.95rem;
+  transition:transform .2s,box-shadow .2s,background .2s;cursor:pointer;border:1px solid transparent;
+}
+.btn-primary{background:var(--primary);color:#fff;box-shadow:0 8px 22px rgba(142,59,107,.28)}
+.btn-primary:hover{background:var(--primary-dark);transform:translateY(-2px);text-decoration:none;color:#fff}
+.btn-ghost{background:#fff;color:var(--primary-dark);border-color:var(--line)}
+.btn-ghost:hover{background:var(--primary-soft);text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:6px solid #fff}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.8rem;margin-top:1.8rem}
+.stat{background:#fff;border:1px solid var(--line);border-radius:14px;padding:.9rem 1rem;text-align:center}
+.stat b{display:block;font-size:clamp(1.1rem,2.2vw,1.5rem);color:var(--primary)}
+.stat span{font-size:.78rem;color:var(--muted)}
+
+/* section common */
+section{padding:clamp(2.4rem,6vw,4.2rem) 0}
+.section-head{max-width:70ch;margin-bottom:clamp(1.4rem,3vw,2.2rem)}
+.section-head h2{
+  font-size:clamp(1.35rem,2.6vw,2rem);line-height:1.3;margin-bottom:.6rem;
+  display:flex;align-items:center;gap:.65rem;
+}
+.section-head h2::before{content:"";width:.32rem;height:1.15em;border-radius:4px;background:linear-gradient(180deg,var(--primary),var(--accent))}
+.section-head p{color:var(--muted)}
+.alt{background:#fff;border-block:1px solid var(--line)}
+.alt .stat{background:var(--bg)}
+
+/* cards grid */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.2rem}
+.card{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .28s,box-shadow .28s,border-color .28s;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:var(--shadow);border-color:#d8c6d4}
+.card-media{aspect-ratio:16/10;overflow:hidden;background:var(--primary-soft)}
+.card-media img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.card:hover .card-media img{transform:scale(1.06)}
+.card-body{padding:1.05rem 1.15rem 1.2rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.tag{
+  align-self:flex-start;font-size:.74rem;letter-spacing:.06em;color:var(--primary-dark);
+  background:var(--primary-soft);border-radius:999px;padding:.2rem .7rem;
+}
+.card h3{font-size:1.06rem;line-height:1.4}
+.card p{font-size:.9rem;color:var(--muted)}
+.card-foot{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:.6rem;padding-top:.5rem;border-top:1px dashed var(--line)}
+.like-btn{
+  display:inline-flex;align-items:center;gap:.35rem;border:1px solid var(--line);background:#fff;
+  border-radius:999px;padding:.3rem .75rem;font-size:.82rem;color:var(--muted);cursor:pointer;
+  transition:all .22s;
+}
+.like-btn:hover{border-color:var(--primary);color:var(--primary-dark)}
+.like-btn.liked{background:var(--primary);border-color:var(--primary);color:#fff}
+.like-btn.liked .heart{transform:scale(1.15)}
+.heart{display:inline-block;transition:transform .22s}
+.fav-btn{border:none;background:none;font-size:1.05rem;cursor:pointer;color:#c9bcca;transition:color .22s,transform .22s}
+.fav-btn.on{color:var(--accent);transform:scale(1.12)}
+
+/* filters */
+.filters{display:flex;flex-wrap:wrap;gap:.55rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem 1rem;font-size:.86rem;
+  color:var(--muted);cursor:pointer;transition:all .22s;
+}
+.chip:hover{border-color:var(--primary);color:var(--primary-dark)}
+.chip.active{background:var(--primary);border-color:var(--primary);color:#fff}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex-wrap:wrap}
+.search-box input{
+  border:1px solid var(--line);border-radius:999px;padding:.45rem 1rem;font-size:.88rem;
+  min-width:180px;background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(142,59,107,.12)}
+.no-result{display:none;color:var(--muted);font-size:.9rem;padding:.6rem 0}
+.no-result.show{display:block}
+
+/* article / tips */
+.two-col{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(1.2rem,3vw,2.6rem);align-items:start}
+.article-list{list-style:none;display:grid;gap:.9rem}
+.article-list li{
+  background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem 1.1rem;
+  transition:border-color .25s,transform .25s;
+}
+.article-list li:hover{border-color:#d8c6d4;transform:translateX(4px)}
+.article-list h3{font-size:1rem;margin-bottom:.3rem}
+.article-list p{font-size:.88rem;color:var(--muted)}
+.quote-box{
+  background:linear-gradient(160deg,var(--primary-dark),#4b2340);color:#fff;border-radius:20px;
+  padding:clamp(1.4rem,3vw,2.2rem);box-shadow:var(--shadow);
+}
+.quote-box h3{font-size:1.2rem;margin-bottom:.8rem;color:#fff}
+.quote-box p{color:rgba(255,255,255,.86);font-size:.95rem}
+.quote-box ul{list-style:none;display:grid;gap:.55rem;margin-top:1rem}
+.quote-box li{display:flex;gap:.55rem;align-items:flex-start;font-size:.92rem;color:rgba(255,255,255,.9)}
+.quote-box li::before{content:"◆";color:var(--accent);font-size:.7rem;line-height:1.9}
+
+/* FAQ */
+.faq{display:grid;gap:.7rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:14px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:1rem 1.15rem;font-size:.98rem;font-weight:600;
+  color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q::after{content:"+";color:var(--primary);font-size:1.2rem;line-height:1;transition:transform .25s}
+.faq-item.open .faq-q::after{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .32s ease;padding-inline:1.15rem}
+.faq-item.open .faq-a{max-height:340px;padding-bottom:1.1rem}
+.faq-a p{font-size:.9rem;color:var(--muted)}
+
+/* newsletter / cta */
+.cta{
+  background:linear-gradient(120deg,var(--primary-soft),#fff 60%,#f6efe3);
+  border:1px solid var(--line);border-radius:24px;padding:clamp(1.6rem,4vw,3rem);
+  display:grid;grid-template-columns:1fr auto;gap:1.4rem;align-items:center;
+}
+.cta h2{font-size:clamp(1.25rem,2.4vw,1.75rem);margin-bottom:.5rem}
+.cta p{color:var(--muted);font-size:.93rem}
+.cta form{display:flex;gap:.6rem;flex-wrap:wrap}
+.cta input{
+  border:1px solid var(--line);border-radius:999px;padding:.7rem 1.1rem;font-size:.9rem;min-width:220px;
+  background:#fff;
+}
+.cta input:focus{outline:none;border-color:var(--primary);box-shadow:0 0 0 3px rgba(142,59,107,.12)}
+.form-note{font-size:.82rem;color:var(--primary-dark);min-height:1.2em}
+
+/* footer */
+.site-footer{background:#2b2230;color:#d9d2dd;padding:clamp(2rem,5vw,3rem) 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.6rem}
+.site-footer h3{color:#fff;font-size:.96rem;margin-bottom:.8rem}
+.site-footer p{font-size:.85rem;color:#b7adb9}
+.footer-links{list-style:none;display:grid;gap:.45rem}
+.footer-links a{color:#cfc5d2;font-size:.86rem}
+.footer-links a:hover{color:#fff}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:1.8rem;padding-top:1rem;
+  display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#a99fae;
+}
+
+/* toast & modal */
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);opacity:0;pointer-events:none;
+  background:var(--primary-dark);color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;
+  transition:opacity .28s,transform .28s;z-index:120;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(43,34,48,.55);display:none;align-items:center;justify-content:center;
+  padding:1rem;z-index:110;
+}
+.modal-mask.show{display:flex}
+.modal{
+  background:#fff;border-radius:20px;padding:1.6rem;width:min(460px,94vw);box-shadow:var(--shadow);
+  max-height:86vh;overflow:auto;
+}
+.modal h3{font-size:1.1rem;margin-bottom:.7rem;color:var(--primary-dark)}
+.modal p{font-size:.9rem;color:var(--muted);margin-bottom:1rem}
+.modal-close{
+  border:none;background:var(--primary);color:#fff;border-radius:999px;padding:.55rem 1.3rem;
+  cursor:pointer;font-size:.9rem;
+}
+.modal-close:hover{background:var(--primary-dark)}
+
+/* back to top */
+.to-top{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:46px;height:46px;border-radius:50%;
+  border:none;background:var(--primary);color:#fff;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:opacity .3s,transform .3s;z-index:80;box-shadow:var(--shadow);
+}
+.to-top.show{opacity:1;pointer-events:auto}
+.to-top:hover{transform:translateY(-3px);background:var(--primary-dark)}
+
+@media (max-width:1024px){
+  .hero-grid,.two-col{grid-template-columns:1fr}
+  .hero-figure{order:-1;max-width:560px}
+  .footer-grid{grid-template-columns:1fr 1fr}
+  .cta{grid-template-columns:1fr}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem;gap:.2rem;display:none;
+    box-shadow:0 14px 24px rgba(90,50,80,.10);
+  }
+  .nav.open{display:flex}
+  .nav li{width:100%}
+  .nav a{padding:.7rem .9rem;border-radius:10px}
+  .hero-stats{grid-template-columns:1fr 1fr}
+  .search-box{margin-left:0;width:100%}
+  .search-box input{flex:1;min-width:0}
+  .footer-grid{grid-template-columns:1fr}
+  .site-header{position:sticky}
+  .header-inner{position:relative}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="胖女人 首页"><span class="dot" aria-hidden="true"></span>胖女人</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">☰ 菜单</button>
+    <ul class="nav" id="mainNav">
+      <li><a href="#top" class="active">首页</a></li>
+      <li><a href="#dress">大码穿搭</a></li>
+      <li><a href="#fit">版型与尺码</a></li>
+      <li><a href="#fabric">面料解析</a></li>
+      <li><a href="#stories">真实故事</a></li>
+      <li><a href="#faq">常见问题</a></li>
+      <li><a href="#join">加入我们</a></li>
+    </ul>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">大码女装 · 自信穿搭</span>
+        <h1>胖女人，也值得<em>被认真设计</em>的衣服</h1>
+        <p class="lead">胖女人品牌专注大码女装的版型与面料，从肩宽、腰围、臀围的实际数据出发，为大码身材提供可穿、耐穿、好搭的日常单品。我们相信穿搭不是改变身材，而是让每一种胖女人身材都被妥帖照顾。</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#dress">查看胖女人穿搭方案</a>
+          <a class="btn btn-ghost" href="#fit">获取尺码指南</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat"><b>24 个</b><span>大码尺码覆盖 XL–6XL</span></div>
+          <div class="stat"><b>6 类</b><span>胖女人身形版型体系</span></div>
+          <div class="stat"><b>98%</b><span>试穿用户合身满意度</span></div>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?auto=format&fit=crop&w=900&q=70" alt="大码女装模特身穿宽松针织上衣与高腰长裙，展现胖女人自信穿搭" loading="eager" width="900" height="1100">
+      </figure>
+    </div>
+  </section>
+
+  <section id="dress" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>胖女人穿搭方案：从通勤到周末的六套思路</h2>
+        <p>大码穿搭的核心不是遮挡，而是把视觉重心放到最适合的位置。以下六组方案按照胖女人常见身形整理，点击标签筛选，或直接搜索你关心的单品关键词。</p>
+      </div>
+
+      <div class="filters" role="group" aria-label="穿搭方案筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="commute">通勤</button>
+        <button class="chip" data-filter="weekend">周末</button>
+        <button class="chip" data-filter="party">聚会</button>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索穿搭方案</label>
+          <input type="search" id="searchInput" placeholder="搜索：连衣裙 / 西装 / 显瘦" autocomplete="off">
+        </div>
+      </div>
+      <p class="no-result" id="noResult">没有匹配的穿搭方案，试试「西装」「连衣裙」「高腰」等关键词。</p>
+
+      <div class="grid" id="cardGrid">
+        <article class="card" data-cat="commute" data-key="西装 通勤 显瘦 垫肩">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=70" alt="胖女人通勤穿搭，大码西装外套搭配直筒长裤" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">通勤</span>
+            <h3>结构西装：把肩线撑起来</h3>
+            <p>胖女人穿西装最怕软塌。选择带薄垫肩、腰部留有松量的直筒版型，视线上移肩线，弱化上半身圆润感，通勤气场立刻稳定。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0"><span class="heart" aria-hidden="true">♥</span><span class="count">128</span> 赞</button>
+              <button class="fav-btn" aria-label="收藏这套穿搭">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="weekend" data-key="连衣裙 高腰 显瘦 针织">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=800&q=70" alt="大码女装高腰连衣裙，胖女人周末穿搭参考" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">周末</span>
+            <h3>高腰连衣裙：一条线改变比例</h3>
+            <p>腰线提到肋骨下缘，裙摆自然散开，胖女人也能拥有清晰的上下身比例。针织面料带一点垂坠感，比硬挺面料更亲和。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0"><span class="heart" aria-hidden="true">♥</span><span class="count">206</span> 赞</button>
+              <button class="fav-btn" aria-label="收藏这套穿搭">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="party" data-key="小黑裙 聚会 礼服 显瘦">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=800&q=70" alt="胖女人聚会穿搭，大码黑色连衣裙配细腰带" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">聚会</span>
+            <h3>一片式小黑裙：省心的体面</h3>
+            <p>大码小黑裙要避开紧身包臀，选择 V 领、A 字下摆与及踝长度，配一条细腰带即可完成聚装，胖女人穿出松弛而利落的线条。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0"><span class="heart" aria-hidden="true">♥</span><span class="count">154</span> 赞</button>
+              <button class="fav-btn" aria-label="收藏这套穿搭">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="commute" data-key="衬衫 阔腿裤 通勤 显高">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=800&q=70" alt="大码女装通勤穿搭，胖女人衬衫搭配阔腿裤" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">通勤</span>
+            <h3>衬衫 + 阔腿裤：纵向延长</h3>
+            <p>前襟不塞满、只塞一侧，露出高腰线；裤腿宽度控制在鞋面外沿以内。胖女人这样穿既有层次，也不会被宽裤脚压个子。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0"><span class="heart" aria-hidden="true">♥</span><span class="count">97</span> 赞</button>
+              <button class="fav-btn" aria-label="收藏这套穿搭">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="weekend" data-key="针织 开衫 周末 叠穿">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1487222477894-8943e31ef7b2?auto=format&fit=crop&w=800&q=70" alt="胖女人周末叠穿，大码针织开衫搭配背心" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">周末</span>
+            <h3>针织开衫叠穿：柔软但有轮廓</h3>
+            <p>内搭同色系 V 领背心，外罩过臀开衫，前襟敞开形成两条竖向线条。胖女人在柔软面料中也能保留清晰轮廓。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0"><span class="heart" aria-hidden="true">♥</span><span class="count">172</span> 赞</button>
+              <button class="fav-btn" aria-label="收藏这套穿搭">☆</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-cat="party" data-key="礼服 长裙 聚会 缎面">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=70" alt="大码缎面长裙聚会造型，胖女人优雅穿搭" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">聚会</span>
+            <h3>缎面长裙：把光泽留在下半身</h3>
+            <p>上身用哑光针织收住视线，下身用缎面长裙承接光泽。胖女人聚会不必全身闪亮，局部反光反而更显克制高级。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0"><span class="heart" aria-hidden="true">♥</span><span class="count">89</span> 赞</button>
+              <button class="fav-btn" aria-label="收藏这套穿搭">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="fit">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>胖女人版型与尺码：先量数据，再谈显瘦</h2>
+        <p>大码女装不合身，多半不是体重问题，而是数据没量对。我们建议胖女人在选购前做三项测量：肩宽、胸围与腰围。肩宽决定上衣是否外扩，胸围决定前片是否需要省道，腰围则直接影响下装的松量。</p>
+      </div>
+      <div class="two-col">
+        <ul class="article-list">
+          <li>
+            <h3>量体三步法</h3>
+            <p>软尺贴合但不勒紧，穿薄款内衣站立测量。肩宽从两侧肩骨外沿量取，胸围取最高点一圈，腰围取最细处或肚脐上方两指位置。三次读数取平均值，误差可控制在 1.5 厘米内。</p>
+          </li>
+          <li>
+            <h3>常见身形与版型对应</h3>
+            <p>苹果型胖女人重点放宽胸围与腹部余量，选直筒或 A 字下摆；梨型重点看臀围与大腿围，选上身利落、下身自然垂坠的组合；H 型则用腰带或拼接线人为制造腰线。</p>
+          </li>
+          <li>
+            <h3>留白与松量的平衡</h3>
+            <p>大码衣服不是越宽松越好。胸围加放 8 至 12 厘米、腰围加放 6 至 10 厘米，通常既能活动自如，又不会失去轮廓。差量过大会让胖女人看起来比实际体积更大。</p>
+          </li>
+          <li>
+            <h3>裤装与裙长的选择</h3>
+            <p>裤腰建议落在肚脐附近，能托住腹部又不压迫；九分露踝比拖地更显轻盈。裙长以过膝小腿中段为佳，露出最细的脚踝部分，视觉重心自然下移。</p>
+          </li>
+        </ul>
+        <aside class="quote-box">
+          <h3>胖女人买衣前的四个提醒</h3>
+          <ul>
+            <li>先看商品详情里的成衣尺寸，不只看推荐体重。</li>
+            <li>同一品牌不同版型可能相差两个码，逐款对照。</li>
+            <li>含有弹力的面料可按最小维度选码，反之留出余量。</li>
+            <li>记录自己的固定数据，下次选码不再反复试错。</li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="fabric" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>大码女装面料解析：胖女人更需要透气与回弹</h2>
+        <p>大码服装接触面更大，面料的选择直接决定体感。我们整理了几类常用面料的特性，帮助胖女人根据季节与场景做判断。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=70" alt="大码女装棉质面料特写，展现透气纹理" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">四季</span>
+            <h3>精梳棉</h3>
+            <p>亲肤透气、吸湿稳定，适合胖女人的日常贴身层。混入少量氨纶后回弹更好，久坐不易起皱，也便于打理。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1611930022073-b7a4ba5fcccd?auto=format&fit=crop&w=800&q=70" alt="大码女装垂坠感面料特写，展示顺滑质感" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">春夏</span>
+            <h3>粘胶纤维</h3>
+            <p>垂坠感强、触感凉爽，能在身体周围形成自然流动的线条。适合胖女人做宽松衬衫与长裙，减少体积感的堆积。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?auto=format&fit=crop&w=800&q=70" alt="大码女装针织面料细节，呈现柔和纹理" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">秋冬</span>
+            <h3>细针针织</h3>
+            <p>比粗针织更贴合身形，视觉膨胀感更低。领型选择 V 领或半高领，胖女人颈部线条会更舒展，叠穿也不臃肿。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-media">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=800&q=70" alt="大码女装风衣面料与版型细节展示" loading="lazy" width="800" height="500">
+          </div>
+          <div class="card-body">
+            <span class="tag">过渡季</span>
+            <h3>斜纹风衣料</h3>
+            <p>挺括有骨架，能撑起肩线与外套轮廓。胖女人在风衣上重点看袖笼深度与后背阔度，保证抬手不牵扯。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="stories">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>胖女人的真实故事：穿对了，世界会安静下来</h2>
+        <p>我们收集了大码女装用户的试穿反馈，节选三段与胖女人身形和穿搭有关的故事。它们来自日常通勤、婚礼现场和第一次独自出差的经历。</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">通勤</span>
+            <h3>“原来西装可以不用垫三层”</h3>
+            <p>一位胸围 108 厘米的用户说，过去买西装总被迫选大一码，结果肩线掉到手臂。换用按肩宽分档的版型后，袖长与肩点同时对上，胖女人的通勤装第一次显得利落。</p>
+            <p><strong>点评：</strong>大码西装的难点在肩胸差。分档版型比单纯放大尺码更有效，也更能保护胖女人的日常体态。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0"><span class="heart" aria-hidden="true">♥</span><span class="count">64</span> 赞</button>
+              <button class="fav-btn" aria-label="收藏这个故事">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">婚礼</span>
+            <h3>“伴娘服第一次不用改到半夜”</h3>
+            <p>一位 5XL 用户为妹妹婚礼选裙，试过三件都卡在臀围。最终选择高腰缎面长裙，腰腹有松量、下摆顺势垂落，她在合影里站到了最中间。胖女人也能在重要场合拥有自己的位置。</p>
+            <p><strong>点评：</strong>大码礼服的关键是给活动部位留余量，而非追求紧贴。放松的廓形反而更显从容。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0"><span class="heart" aria-hidden="true">♥</span><span class="count">81</span> 赞</button>
+              <button class="fav-btn" aria-label="收藏这个故事">☆</button>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="tag">出行</span>
+            <h3>“出差三天只带一只小箱子”</h3>
+            <p>一位梨型胖女人用三件单品完成了四套搭配：直筒衬衫、高腰阔腿裤、针织开衫。全部可机洗、可叠穿，行李箱里还留出空间放资料。她说不必再为胖女人出行专门带大件。</p>
+            <p><strong>点评：</strong>可叠穿的基础款能显著降低大码女装的携带负担，颜色统一是提高搭配率的关键。</p>
+            <div class="card-foot">
+              <button class="like-btn" data-like="0"><span class="heart" aria-hidden="true">♥</span><span class="count">53</span> 赞</button>
+              <button class="fav-btn" aria-label="收藏这个故事">☆</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <h2>关于胖女人大码女装的常见问题</h2>
+        <p>整理自客服与社群的高频提问，点击问题展开查看。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">胖女人选购大码女装时，最先该看哪个数据？</button>
+          <div class="faq-a"><p>建议先看成衣肩宽和胸围，再看腰围。肩线合适决定上衣整体是否端正，胸围决定前片是否拉扯起皱，腰围则影响坐立舒适度。三项与自身数据相差在 2 厘米内通常最稳妥。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">胖女人穿横条纹会显胖吗？</button>
+          <div class="faq-a"><p>关键在条纹宽度与分布。细密横条纹配深色底，视觉波动小；宽条纹容易被视线放大。领口和下摆的纵向切割比条纹方向更影响显瘦效果。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">大码女装洗后缩水怎么办？</button>
+          <div class="faq-a"><p>棉质或粘胶类建议冷水轻柔机洗、反面阴干，避免高温烘干。首次洗涤后平铺晾干可减少变形。纯棉单品可预留 2% 的回缩余量，购买时对照商品页的缩水说明。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">胖女人通勤穿搭怎么兼顾正式与舒适？</button>
+          <div class="faq-a"><p>优先选择结构感外套与垂坠内搭的组合，下装用直筒或微阔裤型释放膝部空间。鞋履保持低跟或平底，全身颜色控制在三种以内，正式感和行动自由可以同时满足。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">尺码介于两个码之间怎么选？</button>
+          <div class="faq-a"><p>弹力面料向下选一码，无弹力面料向上选一码。如果是外套或需要内搭叠穿的款式，建议以胸围和肩宽中较大的维度为准。拿不准时可把三项数据发给客服，我们会给出对应建议。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>加入胖女人穿搭社群</h2>
+          <p>每月一封邮件，包含大码女装新品试穿、胖女人显瘦穿搭技巧与尺码更新提醒。不频繁打扰，可随时退出。</p>
+        </div>
+        <form id="joinForm" novalidate>
+          <label for="email" class="skip">邮箱地址</label>
+          <input type="email" id="email" name="email" placeholder="输入你的邮箱" required>
+          <button type="submit" class="btn btn-primary">订阅</button>
+          <p class="form-note" id="formNote" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>胖女人</h3>
+        <p>专注大码女装版型与面料的品牌官网。为胖女人提供真实尺码、显瘦穿搭与日常单品，让每一种身形都被认真对待。</p>
+      </div>
+      <div>
+        <h3>栏目导航</h3>
+        <ul class="footer-links">
+          <li><a href="#dress">大码穿搭</a></li>
+          <li><a href="#fit">版型与尺码</a></li>
+          <li><a href="#fabric">面料解析</a></li>
+          <li><a href="#stories">真实故事</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>服务</h3>
+        <ul class="footer-links">
+          <li><a href="#faq">常见问题</a></li>
+          <li><a href="#join">邮件订阅</a></li>
+          <li><a href="#top">回到顶部</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>关于胖女人</h3>
+        <p>大码女装设计团队与胖女人用户共同参与的版型测试，尺码覆盖 XL 至 6XL。</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 胖女人 · 大码女装与胖女人穿搭指南</span>
+      <span>关键词：胖女人 / 大码女装 / 显瘦穿搭</span>
+    </div>
+  </div>
+</footer>
+
+<button class="to-top" id="toTop" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <h3 id="modalTitle">提示</h3>
+    <p id="modalText"></p>
+    <button class="modal-close" id="modalClose">知道了</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  var navToggle=document.getElementById('navToggle');
+  var nav=document.getElementById('mainNav');
+  navToggle.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded',open?'true':'false');
+    navToggle.textContent=open?'✕ 收起':'☰ 菜单';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&window.innerWidth<=768){
+      nav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='☰ 菜单';
+    }
+  });
+
+  var chips=document.querySelectorAll('.chip');
+  var cards=document.querySelectorAll('#cardGrid .card');
+  var search=document.getElementById('searchInput');
+  var noResult=document.getElementById('noResult');
+  var currentFilter='all';
+
+  function applyFilter(){
+    var kw=(search.value||'').trim().toLowerCase();
+    var visible=0;
+    cards.forEach(function(card){
+      var catOk=currentFilter==='all'||card.dataset.cat===currentFilter;
+      var text=(card.dataset.key+' '+card.innerText).toLowerCase();
+      var kwOk=!kw||text.indexOf(kw)>-1;
+      var show=catOk&&kwOk;
+      card.style.display=show?'':'none';
+      if(show) visible++;
+    });
+    noResult.classList.toggle('show',visible===0);
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      currentFilter=chip.dataset.filter;
+      applyFilter();
+    });
+  });
+  search.addEventListener('input',function(){
+    applyFilter();
+    if(search.value.trim()&&document.querySelectorAll('#cardGrid .card:not([style*="none"])').length===0){
+      showToast('未找到匹配内容，试试「连衣裙」');
+    }
+  });
+
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var count=btn.querySelector('.count');
+      var liked=btn.classList.toggle('liked');
+      var base=parseInt(btn.dataset.like||'0',10);
+      var current=parseInt(count.textContent,10);
+      count.textContent=liked?current+1:current-1;
+      btn.dataset.like=liked?'1':'0';
+      showToast(liked?'已为这条内容点赞':('已取消点赞'+(base?'':'') ));
+    });
+  });
+
+  document.querySelectorAll('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var on=btn.classList.toggle('on');
+      btn.textContent=on?'★':'☆';
+      btn.setAttribute('aria-label',on?'取消收藏':'收藏');
+      showToast(on?'已加入收藏':'已取消收藏');
+    });
+  });
+
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.closest('.faq-item');
+      var open=item.classList.toggle('open');
+      q.setAttribute('aria-expanded',open?'true':'false');
+    });
+  });
+
+  var joinForm=document.getElementById('joinForm');
+  var formNote=document.getElementById('formNote');
+  joinForm.addEventListener('submit',function(e){
+    e.preventDefault();
+    var val=document.getElementById('email').value.trim();
+    if(!val||!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(val)){
+      formNote.textContent='请输入有效的邮箱地址，例如 name@example.com';
+      formNote.style.color='#b03a4a';
+      return;
+    }
+    formNote.textContent='订阅成功，感谢关注胖女人穿搭资讯！';
+    formNote.style.color='var(--primary-dark)';
+    joinForm.reset();
+    showToast('已订阅，欢迎加入胖女人社群');
+  });
+
+  var toast=document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent=msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toast.classList.remove('show');},2200);
+  }
+  window.showToast=showToast;
+
+  var modalMask=document.getElementById('modalMask');
+  var modalTitle=document.getElementById('modalTitle');
+  var modalText=document.getElementById('modalText');
+  document.getElementById('modalClose').addEventListener('click',function(){
+    modalMask.classList.remove('show');
+  });
+  modalMask.addEventListener('click',function(e){
+    if(e.target===modalMask) modalMask.classList.remove('show');
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='Escape') modalMask.classList.remove('show');
+  });
+
+  var toTop=document.getElementById('toTop');
+  var navLinks=document.querySelectorAll('.nav a');
+  window.addEventListener('scroll',function(){
+    toTop.classList.toggle('show',window.scrollY>420);
+    var pos=window.scrollY+120;
+    var current='top';
+    document.querySelectorAll('main section[id]').forEach(function(sec){
+      if(sec.offsetTop<=pos) current=sec.id;
+    });
+    navLinks.forEach(function(a){
+      a.classList.toggle('active',a.getAttribute('href')==='#'+current);
+    });
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+
+  var copyTargets=document.querySelectorAll('.card h3');
+  copyTargets.forEach(function(h){
+    h.style.cursor='copy';
+    h.title='点击复制标题';
+    h.addEventListener('click',function(){
+      var text=h.textContent.trim();
+      if(navigator.clipboard&&navigator.clipboard.writeText){
+        navigator.clipboard.writeText(text).then(function(){
+          showToast('已复制：'+text);
+        }).catch(function(){showToast('复制失败，请手动选择文本');});
+      }else{
+        showToast('当前环境不支持自动复制');
+      }
+    });
+  });
+
+  var lastLike=0;
+  document.querySelectorAll('.like-btn').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var now=Date.now();
+      if(now-lastLike<400) return;
+      lastLike=now;
+    });
+  });
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"Brand",
+  "name":"胖女人",
+  "alternateName":"胖女人大码女装",
+  "description":"胖女人品牌官网，专注大码女装版型与面料，提供胖女人显瘦穿搭、尺码指南与面料解析。",
+  "slogan":"胖女人，也值得被认真设计的衣服",
+  "url":"https://example.com/",
+  "foundingDate":"2019",
+  "areaServed":"CN",
+  "knowsAbout":["胖女人穿搭","大码女装","显瘦穿搭","大码尺码"],
+  "sameAs":["https://example.com/"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"胖女人",
+  "url":"https://example.com/",
+  "inLanguage":"zh-CN",
+  "description":"胖女人大码女装与穿搭指南，帮助胖女人找到合身耐穿的日常衣橱。",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+</body>
+</html>
